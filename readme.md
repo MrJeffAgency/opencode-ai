@@ -57,6 +57,9 @@ https://raw.githubusercontent.com/MrJeffAgency/opencode-ai/main/AI_Agent.zip
 ```
 https://raw.githubusercontent.com/MrJeffAgency/opencode-ai/main/com_jeff_opencode.zip
 ```
+```
+https://raw.githubusercontent.com/MrJeffAgency/opencode-ai/main/museember.zip
+```
 
 
 
